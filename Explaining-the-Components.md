@@ -4,4 +4,7 @@ The app.component is the home page visible form all other components and allows 
 
 All components utilize methods from the service.ts. They create instances of the service and call the method through that
 
-The first component is the first "page" the user will see. They will be met with a from asking them to fill in data needed for a character and a save button at the bottom 
+The create component is the first "page" the user will see. They will be met with a from asking them to fill in data needed for a character and a save button at the bottom. Using the router buttons at the top of the page to the second page will show that your data is saved on the client and thus the server
+
+The read component displays data from the database that was created in the create component. It also allows you to update and delete posts written to the database
+
