@@ -1,3 +1,3 @@
 This app is an online representation of the basic information for characters in the game "Dungeons & Dragons 5th Edition" which also lets the character generate some Statistic scores they will need to play.
 
-It is made using Angular, utilizing Angular 6 routing, mongoDB, Express as well as Angular materials for the html the look and feel of the app is consistent throughout  There are four components, two interface classes (for data handling) and a service that calls the methods that make the app function.
+It is made using Angular, utilizing Angular 6 routing, mongoDB, Express as well as Angular materials for the html the look and feel of the app is consistent throughout  There are four components, a JS server page, two interface classes (for data handling) and a service that calls the methods that make the app function.
